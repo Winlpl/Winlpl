@@ -29,6 +29,7 @@ Cross-platform instant local file search for **Windows / Linux / macOS** — sea
 The local file indexing and query engine behind SnailQuickSearch. Instant NTFS MFT full-disk indexing with USN incremental sync on Windows, directory traversal on Linux/macOS, pinyin-aware wildcard queries, regex, read-only SQL (PostgreSQL syntax), Lua filters, and a pure C ABI.
 
 [![Stars](https://img.shields.io/github/stars/Winlpl/xunjieso?style=flat-square&logo=github)](https://github.com/Winlpl/xunjieso/stargazers)
+[![Release](https://img.shields.io/github/v/release/Winlpl/xunjieso?style=flat-square&color=3fb950)](https://github.com/Winlpl/xunjieso/releases/latest)
 [![Discussions](https://img.shields.io/badge/Discussions-Join-2f81f7?style=flat-square&logo=github)](https://github.com/Winlpl/xunjieso/discussions)
 [![English README](https://img.shields.io/badge/README-English-3fb950?style=flat-square&logo=readme&logoColor=white)](https://github.com/Winlpl/xunjieso/blob/main/README_EN.md)
 
@@ -40,3 +41,14 @@ The local file indexing and query engine behind SnailQuickSearch. Instant NTFS M
 - **Questions & ideas:** [SnailQuickSearch Discussions](https://github.com/Winlpl/SnailQuickSearch/discussions) · [xunjieso Discussions](https://github.com/Winlpl/xunjieso/discussions)
 - **Bugs & feature requests:** [SnailQuickSearch Issues](https://github.com/Winlpl/SnailQuickSearch/issues) · [xunjieso Issues](https://github.com/Winlpl/xunjieso/issues)
 - **Website:** [www.xunjieso.com](https://www.xunjieso.com/)
+
+---
+
+## 中文简介
+
+我是 Winlpl，独立开发者，专注本地优先、快速、轻量的桌面工具。
+
+- **[蜗牛快搜 SnailQuickSearch](https://github.com/Winlpl/SnailQuickSearch)**：Windows / Linux / macOS 跨平台本地文件即时搜索工具，支持输入即搜、全盘索引、`@一句话` 中文自然语言查询、分组与统计、图片与文档预览和插件系统，MIT 开源。
+- **[迅捷搜引擎 xunjieso](https://github.com/Winlpl/xunjieso)**：蜗牛快搜背后的本地文件索引与查询引擎，纯 C 接口，支持 NTFS MFT / USN、拼音通配符、正则、只读 SQL 与 Lua 过滤。
+
+欢迎 Star、试用、反馈问题或参与贡献。
