@@ -1,0 +1,41 @@
+<div align="center">
+
+# Hi, I'm Winlpl 👋
+
+**Open-source developer · Building fast, local-first desktop tools**
+
+[蜗牛快搜 SnailQuickSearch](https://github.com/Winlpl/SnailQuickSearch) · [迅捷搜引擎 xunjieso](https://github.com/Winlpl/xunjieso) · [Website](https://www.xunjieso.com/)
+
+</div>
+
+---
+
+## 🚀 Featured projects
+
+### [SnailQuickSearch (蜗牛快搜)](https://github.com/Winlpl/SnailQuickSearch)
+
+Cross-platform instant local file search for **Windows / Linux / macOS** — search-as-you-type, full-disk indexing, `@一句话` Chinese natural-language queries, grouping & statistics, image/document previews, five search modes, and a plugin system. Built with **Qt 6 + C++20**, MIT licensed.
+
+[![Stars](https://img.shields.io/github/stars/Winlpl/SnailQuickSearch?style=flat-square&logo=github)](https://github.com/Winlpl/SnailQuickSearch/stargazers)
+[![Release](https://img.shields.io/github/v/release/Winlpl/SnailQuickSearch?style=flat-square&color=3fb950)](https://github.com/Winlpl/SnailQuickSearch/releases/latest)
+[![Download](https://img.shields.io/badge/Download-latest-2f81f7?style=flat-square&logo=github)](https://github.com/Winlpl/SnailQuickSearch/releases/latest)
+[![Discussions](https://img.shields.io/badge/Discussions-Join-2f81f7?style=flat-square&logo=github)](https://github.com/Winlpl/SnailQuickSearch/discussions)
+[![English README](https://img.shields.io/badge/README-English-3fb950?style=flat-square&logo=readme&logoColor=white)](https://github.com/Winlpl/SnailQuickSearch/blob/main/README_EN.md)
+
+`Windows` `Linux` `macOS` `C++20` `Qt 6` `MFT` `USN` `MIT`
+
+### [xunjieso (迅捷搜引擎)](https://github.com/Winlpl/xunjieso)
+
+The local file indexing and query engine behind SnailQuickSearch. Instant NTFS MFT full-disk indexing with USN incremental sync on Windows, directory traversal on Linux/macOS, pinyin-aware wildcard queries, regex, read-only SQL (PostgreSQL syntax), Lua filters, and a pure C ABI.
+
+[![Stars](https://img.shields.io/github/stars/Winlpl/xunjieso?style=flat-square&logo=github)](https://github.com/Winlpl/xunjieso/stargazers)
+[![Discussions](https://img.shields.io/badge/Discussions-Join-2f81f7?style=flat-square&logo=github)](https://github.com/Winlpl/xunjieso/discussions)
+
+`C` `Indexing` `MFT` `USN` `SQL` `Lua` `Cross-platform`
+
+## 💬 Get involved
+
+- **Download & try:** [SnailQuickSearch latest release](https://github.com/Winlpl/SnailQuickSearch/releases/latest)
+- **Questions & ideas:** [SnailQuickSearch Discussions](https://github.com/Winlpl/SnailQuickSearch/discussions) · [xunjieso Discussions](https://github.com/Winlpl/xunjieso/discussions)
+- **Bugs & feature requests:** [SnailQuickSearch Issues](https://github.com/Winlpl/SnailQuickSearch/issues) · [xunjieso Issues](https://github.com/Winlpl/xunjieso/issues)
+- **Website:** [www.xunjieso.com](https://www.xunjieso.com/)
