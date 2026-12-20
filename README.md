@@ -30,6 +30,7 @@ The local file indexing and query engine behind SnailQuickSearch. Instant NTFS M
 
 [![Stars](https://img.shields.io/github/stars/Winlpl/xunjieso?style=flat-square&logo=github)](https://github.com/Winlpl/xunjieso/stargazers)
 [![Discussions](https://img.shields.io/badge/Discussions-Join-2f81f7?style=flat-square&logo=github)](https://github.com/Winlpl/xunjieso/discussions)
+[![English README](https://img.shields.io/badge/README-English-3fb950?style=flat-square&logo=readme&logoColor=white)](https://github.com/Winlpl/xunjieso/blob/main/README_EN.md)
 
 `C` `Indexing` `MFT` `USN` `SQL` `Lua` `Cross-platform`
 
